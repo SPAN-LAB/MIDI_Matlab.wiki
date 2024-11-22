@@ -6,7 +6,7 @@ Collection of scripts to run MIDI and AUdio recordings
 
 audiodevice_details.m to query the indices of audio device inputs and outputs
 
-mididevice_details.m to query the indices of audio device inputs and outputs
+mididevice_details.m to query the indices of MIDI device inputs and outputs
 
 fun_midiaudio_start.m to start midi and audio recordings
 
